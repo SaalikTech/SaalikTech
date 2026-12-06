@@ -35,6 +35,4 @@ Work published here includes:
 - Continuously developing expertise in software engineering and backend system design.
 
 ## Notes
-
-- Projects and technical material published here demonstrate practical software development, experimentation, and continued learning.
-- Emphasis on clean code, maintainability, reliability, and sound engineering practices.
+Projects and code published here demonstrate my software engineering learning, development skills, and practical experience.
