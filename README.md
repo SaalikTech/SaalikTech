@@ -31,7 +31,7 @@ Work published here includes:
 - Hands-on experience building backend and full-stack software projects.
 - Developed an asynchronous HTTP caching service using FastAPI, HTTPX, and SQLite.
 - Built a medical appointment platform using Flask, React, and PostgreSQL.
-- Explored backend architecture and layered application design through Go projects.
+- Explored backend architecture and layered application design through Python and Go projects.
 - Continuously developing expertise in software engineering and backend system design.
 
 ## Notes
